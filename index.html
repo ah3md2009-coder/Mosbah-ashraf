@@ -153,7 +153,7 @@ const firebaseConfig = {
 /* ضع UID حساب الأستاذ هنا بعد إنشائه */
 const ADMIN_UID = "vO0dJsgdzLeCjQKndXRpZVeM5Ro2";
 const ready = Object.values(firebaseConfig).every(v => v && !v.startsWith("PASTE_")) &&
-              ADMIN_UID && !ADMIN_UID.startsWith("PASTE_");
+              ADMIN_UID && !ADMIN_UID.startsWith("vO0dJsgdzLeCjQKndXRpZVeM5Ro2");
 const $ = id => document.getElementById(id);
 let auth, db, currentUser = null, profile = null, mode = "login";
 const grades = ["أولى إعدادي","تانية إعدادي","تالتة إعدادي","أولى ثانوي","تانية ثانوي","تالتة ثانوي"];
